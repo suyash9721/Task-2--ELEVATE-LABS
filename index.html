@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful, interactive to-do list application built with Vanilla JS.">
+    <title>Dynamic To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Decorative floating background emojis -->
+    <div class="emoji-bg">
+        <div class="emoji" style="--delay: 0s; --left: 10%; --size: 2rem;">❓</div>
+        <div class="emoji" style="--delay: 2s; --left: 25%; --size: 3rem;">💡</div>
+        <div class="emoji" style="--delay: 4s; --left: 80%; --size: 2.5rem;">🎯</div>
+        <div class="emoji" style="--delay: 1s; --left: 90%; --size: 2rem;">🚀</div>
+        <div class="emoji" style="--delay: 3s; --left: 70%; --size: 3.5rem;">🧠</div>
+        <div class="emoji" style="--delay: 5s; --left: 15%; --size: 2.5rem;">📝</div>
+        <div class="emoji" style="--delay: 1.5s; --left: 50%; --size: 3rem;">✨</div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>My Premium To-Do List</h1>
+            <p>Manage your daily tasks with style</p>
+        </header>
+
+        <div class="input-container">
+            <input type="text" id="task-input" placeholder="What needs to be done?" aria-label="Add a new task">
+            <button id="add-btn" aria-label="Add Task">
+                <i class="fas fa-plus"></i> Add
+            </button>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- Tasks will be injected here dynamically -->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
